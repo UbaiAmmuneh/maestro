@@ -1,0 +1,26 @@
+{
+  "name": "maestro",
+  "description": "Tiered multi-agent orchestration for Claude Code. An Opus session with a Fable advisor plans and judges; Sonnet builders and researchers execute; Haiku scouts and runners do the mechanical work; Opus refuter, debugger and differential-repro verifier step in on risk. Rules auto-load at session start, a BLOCKED/resume protocol lets workers escalate decisions, an optional Fable-conductor guard hook, /handoff for context-light sessions, shared agent rules with a gated commit, a merge-on-green gate, long-run status/listener loops, and an evolve loop that turns corrections into rules.",
+  "version": "1.1.0",
+  "author": {
+    "name": "UbaiAmmuneh"
+  },
+  "license": "MIT",
+  "keywords": [
+    "orchestrator",
+    "subagents",
+    "multi-agent",
+    "fable",
+    "opus",
+    "sonnet",
+    "haiku",
+    "advisor",
+    "model-tiers",
+    "handoff",
+    "worktrees",
+    "ci",
+    "guardrails"
+  ],
+  "homepage": "https://github.com/UbaiAmmuneh/maestro",
+  "repository": "https://github.com/UbaiAmmuneh/maestro"
+}

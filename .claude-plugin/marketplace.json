@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "maestro",
+  "description": "Maestro: tiered multi-agent orchestration for Claude Code",
+  "owner": { "name": "UbaiAmmuneh" },
+  "plugins": [
+    {
+      "name": "maestro",
+      "description": "Opus orchestrator + Fable advisor, Sonnet builders, Haiku scouts/runners, risk-triggered Opus review and differential-repro verification, guardrails and long-run loops.",
+      "category": "development",
+      "source": "./"
+    }
+  ]
+}
